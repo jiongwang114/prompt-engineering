@@ -1,0 +1,6 @@
+# .gitignore — 保护敏感文件
+.env
+logs/
+__pycache__/
+*.pyc
+prompt_engineering_guide.md
